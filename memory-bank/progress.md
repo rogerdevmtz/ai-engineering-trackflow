@@ -1322,4 +1322,63 @@ lint del paquete/backoffice y build del backoffice correctos. Las cinco capturas
 de la PR aparecen ahora visibles, sin desplegables; originales cargados y
 pareja móvil alineada comprobados en GitHub. Descripción breve con alcance,
 desafíos resueltos, comprobaciones locales y enlace al README de uso.
-Próximo paso: entregar la URL de la PR en el campus y atender la revisión.
+El estudiante confirma haber entregado la URL de la PR #3 en el campus el
+09/11/2026; confirmación comunicada en el chat, sin comprobar el registro del campus.
+
+## 04/12/2026 — Integración local de la entrega anterior
+
+La captura del campus aportada por el estudiante muestra el hito de scripts
+aprobado y el visto bueno del profesor para unir las ramas.
+
+Por indicación del estudiante, `main` avanzó hasta `a1586e3`, la punta de
+`feature/domain-models`. Se conservó la edición local de este archivo. La
+referencia local `origin/main` sigue cuatro commits por detrás. El estado de
+la PR #3 en GitHub queda por comprobar. Se verificaron las referencias Git y
+el diff local. Próximo paso: continuar con la preparación del Hito 3.
+
+## 04/12/2026 — Tracker de candidaturas listo para revisión visual local
+
+Implementada la aplicación `uis/talent-pipeline-tracker` en la rama
+`codex/hito-3-talent-pipeline`, con listado, filtros, búsqueda, detalle,
+alta, edición, cambios de seguimiento y notas. Se contrastaron el briefing
+de TrackFlow, OpenAPI y las respuestas de lectura de la API de demostración.
+Build y lint correctos. En Chrome se comprobaron filtros combinados, búsqueda
+por nombre, navegación con filtros conservados, validación de campos vacíos
+y reflujo a 390 px. El preflight de escritura respondió correctamente.
+Queda pendiente la aprobación visual del estudiante antes de preparar la
+publicación. Las comprobaciones posteriores se registran abajo.
+
+El listado incorpora la referencia visual aportada por el estudiante, con
+filtros agrupados, iniciales y acceso «Ver ficha» en escritorio. En móvil,
+cada fila se reorganiza en un bloque de lectura. Comprobados el acceso al
+detalle y el reflujo sin desbordamiento a 390 px en Chrome. Pendiente de
+aprobación visual.
+
+El tracker comparte la variante de logotipo de la landing y el backoffice.
+Se revisaron en Chrome los indicadores de los desplegables y los enlaces
+del detalle. Los desplegables del detalle caben a 390 px sin desbordamiento.
+
+La referencia de detalle se aplicó a la cabecera y a los paneles de Datos,
+Seguimiento y Notas. En Chrome se verificaron la alineación en escritorio,
+el reflujo a 390 px y la apertura y cancelación de la edición. Pasaron ESLint
+y TypeScript. La revisión visual del estudiante sigue pendiente.
+
+El alta agrupa datos personales y documentación. En Chrome se verificaron
+sus dos columnas en escritorio, la columna única y las acciones apiladas a
+390 px, y la vuelta al listado al cancelar. En la ficha móvil se comprobó
+el orden Seguimiento, Datos y Notas, sin desbordamiento horizontal.
+
+Verificación final local: ESLint, TypeScript y build correctos. En Chrome se
+probó la búsqueda por correo y se revisaron las tres pantallas a 320 px,
+con comprobaciones adicionales de alta y seguimiento a 390 px. En la API de
+4Geeks se probaron alta, PATCH de estado y etapa, edición con persistencia y
+creación, lectura y eliminación de notas mediante un registro ficticio. Se
+verificó su retirada. En una segunda prueba en Chrome se confirmó el alta,
+PATCH de estado y etapa, edición y creación de una nota desde la interfaz,
+con confirmaciones visibles. También se comprobó el error de ficha ausente
+y el reintento. La eliminación de la nota se verificó contra la API. Se
+retiraron los registros ficticios. La entrega incluye seis capturas del
+listado, la ficha y el alta en escritorio y móvil en
+`docs/evidence/talent-pipeline`. Verificados de nuevo lint y build al
+preparar la entrega. La publicación y el envío al campus se registran
+cuando estén confirmados.
