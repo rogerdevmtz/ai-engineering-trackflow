@@ -4,7 +4,13 @@ Actualizado el 09/11/2026. Negocio y alcance: [projectbrief.md](projectbrief.md)
 
 ## Stack y organización
 
-React 19, TypeScript 6, Vite 8, Tailwind CSS 4 y pnpm.
+El tracker de candidaturas en `uis/talent-pipeline-tracker` es una aplicación
+Next.js App Router con React, TypeScript y Tailwind, independiente de las
+aplicaciones Vite. Reutiliza la marca, el tipo Archivo y los tokens compartidos.
+Arranca con `npm run dev` en 5175 y consume la API de demostración de 4Geeks
+mediante `NEXT_PUBLIC_API_URL`. Su README documenta el arranque y los checks.
+
+Website y backoffice usan React 19, TypeScript 6, Vite 8, Tailwind CSS 4 y pnpm.
 Las dependencias y scripts están en el package.json de cada aplicación;
 las versiones resueltas, en su pnpm-lock.yaml.
 
