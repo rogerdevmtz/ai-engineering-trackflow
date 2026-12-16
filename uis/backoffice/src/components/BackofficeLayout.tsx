@@ -7,11 +7,17 @@ const sections: { id: string; label: string; icon: IconName }[] = [
   { id: 'resumen', label: 'Resumen', icon: 'overview' },
   { id: 'pedidos', label: 'Pedidos', icon: 'orders' },
   { id: 'almacenes', label: 'Almacenes', icon: 'warehouse' },
+  { id: 'incidencias', label: 'Incidencias', icon: 'review' },
 ]
-export default function BackofficeLayout({ children, toolbar, heading }: { children: ReactNode; toolbar?: ReactNode; heading?: ReactNode }) {
-  const [active, setActive] = useState('resumen')
+export default function BackofficeLayout({ children, toolbar, heading, incidents = false }: { children: ReactNode; toolbar?: ReactNode; heading?: ReactNode; incidents?: boolean }) {
+  const [active, setActive] = useState(incidents ? 'incidencias' : 'resumen')
+  function link(id: string) {
+    if (id === 'incidencias') return '?incidencias'
+    return incidents ? './#' + id : '#' + id
+  }
   const [collapsed, setCollapsed] = useState(false)
   useEffect(() => {
+    if (incidents) return
     const desktop = window.matchMedia('(min-width:761px)')
     let observer: IntersectionObserver
     function observeSections() {
@@ -27,17 +33,17 @@ export default function BackofficeLayout({ children, toolbar, heading }: { child
     observeSections()
     desktop.addEventListener('change', observeSections)
     return () => { observer.disconnect(); desktop.removeEventListener('change', observeSections) }
-  }, [])
+  }, [incidents])
   return <div className="office-shell" data-nav-collapsed={collapsed}>
     <a className="skip-link" href="#contenido">Saltar al contenido</a>
     <aside className="office-sidebar">
       <div className="sidebar-brand-row">
-        <a className="office-brand" href="#resumen" aria-label="TrackFlow, resumen de operaciones"><img className="brand-wordmark" src={logo} alt="TrackFlow" width="144" height="30" /><img className="brand-mark" src={mark} alt="" width="28" height="28" /></a>
+        <a className="office-brand" href={link('resumen')} aria-label="TrackFlow, resumen de operaciones"><img className="brand-wordmark" src={logo} alt="TrackFlow" width="144" height="30" /><img className="brand-mark" src={mark} alt="" width="28" height="28" /></a>
         <button className="sidebar-toggle" type="button" aria-label={collapsed ? 'Expandir navegación' : 'Contraer navegación'} aria-expanded={!collapsed} aria-controls="office-navigation" onClick={() => setCollapsed(value => !value)}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3" /><path d="M9 5v14" /><path className="toggle-chevron" d="m15 9-3 3 3 3" /></svg>
         </button>
       </div>
-      <nav id="office-navigation" aria-label="Secciones del backoffice">{sections.map(section => <a key={section.id} href={`#${section.id}`} aria-label={section.label} title={collapsed ? section.label : undefined} aria-current={active === section.id ? 'location' : undefined} onClick={() => {
+      <nav id="office-navigation" aria-label="Secciones del backoffice">{sections.map(section => <a key={section.id} href={link(section.id)} aria-label={section.label} title={collapsed ? section.label : undefined} aria-current={active === section.id ? 'location' : undefined} onClick={() => {
         setActive(section.id)
         if (section.id === 'resumen' && window.matchMedia('(min-width:761px)').matches) document.querySelector('.office-workspace')?.scrollTo({ top:0, behavior:'instant' })
       }}><span className="nav-icon"><Icon name={section.icon} /></span><span className="nav-label">{section.label}</span></a>)}</nav>

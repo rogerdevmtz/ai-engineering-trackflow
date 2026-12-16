@@ -61,7 +61,8 @@ y una skill de mantenimiento en `.agents/`.
 - [Hito 1](docs/milestone-1.md): requisitos, evidencias y entrega Git pendiente.
 
 Las aplicaciones se instalan y ejecutan desde sus propias carpetas con pnpm.
-No hay runner global, backend ni integraciones reales en este hito.
+El [analizador de incidencias](services/api/README.md) comparte la lógica de
+Python entre consola y API local, accesible desde el backoffice. Sin integraciones reales.
 Las carpetas de plantilla se conservan para los siguientes módulos.
 
 ---

@@ -37,6 +37,10 @@ y derive los casos necesarios a una persona.
 Estas capacidades son objetivos futuros y todavía no están
 implementadas.
 
+El analizador local de incidencias permite a Atención al Cliente revisar
+la calidad de un CSV, calcular métricas agregadas y exportarlas desde
+consola o backoffice. Se utiliza una muestra de prueba anonimizada.
+
 El hito de fundamentos incorpora lógica didáctica de inventario, tarifas y
 selección de transportistas en TypeScript, con datos ficticios y laboratorio
 local. No constituye un recomendador operativo ni integración real.
