@@ -12,6 +12,10 @@ al dashboard. Usa Archivo local y tokens compartidos; no conecta sistemas reales
 
 ## Ejecutar
 
+Para analizar un CSV en **Incidencias**, iniciar también la
+[API local](../../services/api/README.md). Abrir `/?incidencias` o usar
+el menú. El resto del panel y el laboratorio funcionan sin ese servicio.
+
 Desde esta carpeta:
 
 ```bash
@@ -57,7 +61,7 @@ el listado. La imagen del almacén cierra la columna de estados en escritorio,
 con etiqueta ilustrativa y degradado continuo; 150px de imagen en escritorio,
 110px en tablet y 96px en móvil. La altura del panel se ajusta a su contenido.
 
-Sin persistencia, autenticación, conexión a SGA, tracking real, API ni
+El panel de pedidos sigue sin persistencia, autenticación, conexión a SGA, tracking real ni
 automatizaciones. No utilizar la demo para datos operativos reales.
 
 ## Estructura e identidad vigente
@@ -79,7 +83,7 @@ gap16, botones16 con mínimo44px, títulos de panel15, acciones12 y cifras30.
 Escritorio: sidebar184 contraíble a76, centro flexible y estados250;
 hasta1100px se apilan gráfica, estados y pedidos. Desde761px, sidebar
 inmóvil y workspace con scroll: cabecera/búsqueda y contenido se desplazan
-juntos; estados sticky16 y altura natural. Tres enlaces al mismo nivel,
+juntos; estados sticky16 y altura natural. Cuatro enlaces al mismo nivel,
 activo con indicador/icono naranja; sin menús anidados ni tarjeta activa.
 
 Móvil hasta760px: logo centrado arriba; título, aviso y buscador debajo.

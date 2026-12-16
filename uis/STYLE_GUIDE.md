@@ -215,7 +215,7 @@ La barra fija y su espacio reservado desaparecen al confirmar.
 Tres zonas desde 1101px: sidebar 184px, centro flexible y distribución
 por estado de 250px. Shell con margen/gap 16px, máximo 1600px.
 Sidebar contraíble a 76px, con símbolo aprobado y nombres accesibles.
-Tres enlaces al mismo nivel: Resumen, Pedidos y Almacenes; selección con
+Cuatro enlaces al mismo nivel (Resumen, Pedidos, Almacenes e Incidencias), selección con
 marca de 2px e icono naranja, sin árbol, tarjetas anidadas ni rótulo extra.
 
 Desde 761px, shell de `100svh`: sidebar inmóvil, workspace con scroll propio.

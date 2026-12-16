@@ -62,7 +62,8 @@ and a maintenance skill under `.agents/`.
 - [Milestone 1](docs/milestone-1.md): requirements, evidence and pending Git delivery.
 
 Install and run each application from its own directory with pnpm.
-This milestone has no root workspace runner, backend or live integrations.
+The [incident analyzer](services/api/README.md) shares Python logic between the CLI
+and the local API used by the backoffice. There are no live integrations.
 Template directories remain available for later modules.
 
 ---

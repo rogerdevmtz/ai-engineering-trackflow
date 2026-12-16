@@ -1382,3 +1382,19 @@ listado, la ficha y el alta en escritorio y móvil en
 `docs/evidence/talent-pipeline`. Verificados de nuevo lint y build al
 preparar la entrega. La publicación y el envío al campus se registran
 cuando estén confirmados.
+
+## 16/12/2026 — Analizador de incidencias
+
+Rama `codex/incidents-analysis` desde `main`. [Uso y pruebas](../services/api/README.md).
+La introducción del briefing menciona 1.000 filas, pero su tabla y el fichero
+oficial contienen 100. Los informes del original y de la muestra anonimizada
+coinciden (95 válidas, 5 excluidas, 52 cierres y media 3,06). El analizador
+procesó además un millón de filas sintéticas en memoria mediante un generador.
+
+Lint y build del backoffice correctos. Pasaron 8 pruebas de Python y 33 de
+logística. La respuesta 422 a formularios incorrectos omite el texto enviado.
+Comprobadas la igualdad de las exportaciones y la descarga en dos pestañas.
+En Chrome se probaron teclado, arrastre, errores de carga, filtros de pedidos,
+reporte del laboratorio y panel a 320, 390, 768, 1024 y 1440 px. Capturas
+de [consola](../docs/evidence/incidents-console.png) y [panel](../docs/evidence/incidents-panel.png).
+Sin pruebas en móvil físico. El estudiante aprueba la publicación para revisión docente.

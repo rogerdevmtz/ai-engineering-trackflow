@@ -1,6 +1,6 @@
 # TrackFlow — Contexto técnico
 
-Actualizado el 09/11/2026. Negocio y alcance: [projectbrief.md](projectbrief.md).
+Actualizado el 16/12/2026. Negocio y alcance: [projectbrief.md](projectbrief.md).
 
 ## Stack y organización
 
@@ -23,7 +23,10 @@ las versiones resueltas, en su pnpm-lock.yaml.
 - `.agents/rules` y `.agents/skills`: configuración del agente de desarrollo.
 - `agents` y `skills`: carpetas de producto de la plantilla, con otro propósito.
 - `docs/milestone-1.md`: requisitos y evidencias del hito.
-- `services`: ubicación prevista para backend; no hay backend implementado.
+- [API local de incidencias](../services/api/README.md) con FastAPI, Uvicorn y
+  Python 3.13 en 8000. Vite reenvía `/api/incidents` desde el backoffice.
+  La página `/?incidencias` y `scripts/analyze.py` usan el mismo analizador,
+  por HTTP y por importación respectivamente. Comandos y límites en el README.
 
 Conservar la estructura de la plantilla y consultar los README de cada carpeta.
 No añadir dependencias sin una necesidad de la tarea.
